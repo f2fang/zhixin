@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="知心解忧｜湾区女性生活互助，一个温暖、安心、值得信赖的湾区女性互助空间。" />
+  <title>知心解忧｜湾区女性生活互助</title>
+  <style>
+    :root{
+      --purple:#6f4aa8;
+      --purple-deep:#563783;
+      --purple-soft:#d7c4ee;
+      --purple-line:#cdb8e5;
+      --text:#4f4660;
+      --muted:#685f76;
+      --page:#fbf9ff;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+      color:var(--text);
+      background:var(--page);
+      line-height:1.85;
+    }
+    a{color:inherit}
+
+    .hero{
+      min-height:100vh;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:url('wisteria-campus.jpg') center center/cover no-repeat;
+      overflow:hidden;
+      padding:80px 20px;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(rgba(252,248,255,.76),rgba(250,246,255,.70)),
+        linear-gradient(90deg,rgba(240,228,248,.18),rgba(255,255,255,.08),rgba(240,228,248,.18));
+    }
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:radial-gradient(circle at center,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 62%);
+      pointer-events:none;
+    }
+    .hero-content{
+      position:relative;
+      z-index:2;
+      width:min(980px,94vw);
+      margin:auto;
+    }
+    .brand{
+      margin:0;
+      font-size:clamp(30px,4.2vw,58px);
+      line-height:1.15;
+      white-space:nowrap;
+      font-weight:700;
+      color:var(--purple-deep);
+      letter-spacing:.02em;
+      text-shadow:0 1px 0 rgba(255,255,255,.75);
+    }
+    .subtitle{
+      margin:28px auto 14px;
+      font-size:clamp(20px,2.1vw,30px);
+      color:var(--purple-deep);
+      font-weight:500;
+    }
+    .rule{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:16px;
+      margin:30px auto 28px;
+      width:min(520px,80vw);
+      color:#c49ce2;
+    }
+    .rule span.line{
+      flex:1;
+      height:1px;
+      background:linear-gradient(90deg,transparent,var(--purple-line),transparent);
+    }
+    .intro{
+      max-width:760px;
+      margin:0 auto;
+      font-size:clamp(17px,1.6vw,22px);
+      color:#5e5470;
+    }
+    .intro p{margin:0 0 18px}
+    .scroll{
+      display:inline-block;
+      margin-top:26px;
+      text-decoration:none;
+      color:var(--purple-deep);
+      font-weight:700;
+      border-bottom:1px solid rgba(86,55,131,.28);
+      padding-bottom:3px;
+    }
+
+    main{
+      width:min(920px,90%);
+      margin:0 auto;
+      padding:70px 0 46px;
+    }
+    section{
+      padding:26px 0 40px;
+      border-bottom:1px solid #e9e0f3;
+    }
+    section:last-of-type{border-bottom:none}
+    h2{
+      margin:0 0 20px;
+      font-size:30px;
+      color:var(--purple-deep);
+      font-weight:700;
+    }
+    p{margin:0 0 16px}
+    ul{
+      margin:8px 0 0;
+      padding-left:24px;
+    }
+    li{margin:9px 0}
+    .philosophy{
+      text-align:center;
+      padding-top:48px;
+      padding-bottom:50px;
+    }
+    .philosophy .lead{
+      font-size:26px;
+      color:var(--purple-deep);
+      font-weight:700;
+      margin-bottom:12px;
+    }
+    .contact{
+      text-align:center;
+      padding-top:44px;
+    }
+    .email{
+      display:inline-block;
+      margin-top:8px;
+      text-decoration:none;
+      color:var(--purple-deep);
+      font-weight:800;
+      font-size:20px;
+      border:1px solid #cbb5e4;
+      padding:12px 18px;
+      border-radius:999px;
+      background:#fff;
+    }
+    footer{
+      text-align:center;
+      color:#867a92;
+      font-size:13px;
+      padding:18px 20px 40px;
+    }
+
+    @media(max-width:640px){
+      .hero{min-height:92vh;padding:64px 18px}
+      .brand{font-size:clamp(21px,6.1vw,34px);white-space:nowrap}
+      .subtitle{font-size:20px}
+      .intro{font-size:17px}
+      main{padding-top:48px}
+      h2{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="brand">🌸 知心解忧｜湾区女性生活互助</h1>
+      <div class="subtitle">一个温暖、安心、值得信赖的湾区女性互助空间。</div>
+
+      <div class="rule">
+        <span class="line"></span>
+        <span>♥</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="intro">
+        <p>我们是两位在湾区生活多年的女性，希望通过女性之间的陪伴与互助，为有需要的姐妹提供一份真诚、轻松的支持。</p>
+        <p>有时候，我们需要的并不是什么专业服务，只是想找个人说说话、一起喝杯咖啡、出去走走，或者在需要的时候有人陪在身边。</p>
+      </div>
+
+      <a class="scroll" href="#services">了解更多 ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="services">
+      <h2>🌸 我们目前主要提供</h2>
+      <ul>
+        <li>倾听、聊天、解忧</li>
+        <li>陪伴喝咖啡、吃饭、逛街</li>
+        <li>陪伴散步、运动、瑜伽、徒步</li>
+        <li>陪同参加活动、展览、演出</li>
+        <li>宝妈交流、女性成长交流</li>
+        <li>新移民生活交流与陪伴</li>
+        <li>湾区生活经验分享</li>
+      </ul>
+    </section>
+
+    <section>
+      <p>无论你是刚来到湾区，想认识新的朋友；还是生活忙碌、偶尔想找个人聊聊天；又或者只是想有人陪你一起出去走走，都欢迎联系我们。🌷</p>
+      <p>其他合理、合法的生活互助需求，也可以根据实际情况提前沟通，我们会看看是否能够提供帮助。</p>
+    </section>
+
+    <section>
+      <h2>💐 服务方式</h2>
+      <p>目前主要面向湾区成年女性。</p>
+      <p>时间、地点、具体需求及费用提前沟通确认，可根据情况提供线上或线下服务。</p>
+      <p>首次见面建议选择公共场所，让彼此都更加轻松安心。</p>
+    </section>
+
+    <section class="philosophy">
+      <h2>❤️ 我们的理念</h2>
+      <div class="lead">女性帮助女性，互助创造温暖。</div>
+      <p>希望在你需要的时候，身边刚好有一个可以说说话、一起走走、值得信赖的人。</p>
+      <p>期待与你相识。🌸</p>
+    </section>
+
+    <section class="contact">
+      <h2>联系我们</h2>
+      <p>欢迎通过邮件联系我们。</p>
+      <a class="email" href="mailto:zhixinbayarea@gmail.com?subject=知心解忧咨询">zhixinbayarea@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 知心解忧 Zhixin Bay Area
+  </footer>
+
+</body>
+</html>
