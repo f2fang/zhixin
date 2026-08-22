@@ -163,11 +163,56 @@
     }
 
     @media(max-width:640px){
-      .hero{min-height:92vh;padding:64px 18px}
-      .brand{font-size:clamp(21px,6.1vw,34px);white-space:nowrap}
-      .subtitle{font-size:20px}
-      .intro{font-size:17px}
-      main{padding-top:48px}
+      .hero{
+        min-height:auto;
+        display:block;
+        padding:0;
+        background:none;
+        text-align:center;
+        overflow:visible;
+      }
+      .hero::before{
+        position:relative;
+        display:block;
+        content:"";
+        inset:auto;
+        width:100%;
+        height:38vw;
+        min-height:150px;
+        max-height:230px;
+        background:
+          linear-gradient(rgba(244,236,252,.12),rgba(244,236,252,.12)),
+          url('wisteria-campus.jpg') center center/cover no-repeat;
+      }
+      .hero::after{display:none}
+      .hero-content{
+        width:100%;
+        padding:34px 24px 38px;
+        background:linear-gradient(180deg,#fbf8ff 0%,#ffffff 100%);
+      }
+      .brand{
+        font-size:31px;
+        line-height:1.35;
+        white-space:normal;
+        letter-spacing:0;
+      }
+      .subtitle{
+        margin-top:18px;
+        font-size:18px;
+        line-height:1.7;
+      }
+      .rule{
+        margin:23px auto 22px;
+        width:min(330px,80vw);
+      }
+      .intro{
+        font-size:16px;
+        line-height:1.9;
+        max-width:520px;
+      }
+      .intro p{margin-bottom:17px}
+      .scroll{margin-top:12px}
+      main{padding-top:38px}
       h2{font-size:26px}
     }
   </style>
@@ -216,8 +261,7 @@
     <section>
       <h2>💐 服务方式</h2>
       <p>目前主要面向湾区成年女性。</p>
-      <p>我们以女性之间的自愿互助与陪伴为出发点，根据彼此的时间和实际情况提供力所能及的帮助。</p>
-      <p>时间、地点及具体需求可以提前沟通，可根据情况提供线上或线下互助。</p>
+      <p>时间、地点、具体需求及费用提前沟通确认，可根据情况提供线上或线下服务。</p>
       <p>首次见面建议选择公共场所，让彼此都更加轻松安心。</p>
     </section>
 
